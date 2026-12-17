@@ -10,11 +10,14 @@ Shim pcb to allow remote control of rollxio garage door via wifi or bluetooth
 
 ## Top preview
 
-<img width="675" height="899" alt="image" src="https://github.com/user-attachments/assets/d2ddb9e6-b098-402c-8ca3-997904c82c2b" />
+![Board top preview](docs/preview_top.png)
 
 ## Preview 3d render
 
-<img width="997" height="795" alt="image" src="https://github.com/user-attachments/assets/c634de15-5f64-4e7b-b924-3b883c31578c" />
-<img width="950" height="835" alt="image" src="https://github.com/user-attachments/assets/e4845426-6d75-489d-b3c4-9a4af16505b4" />
+![Board 3D preview](docs/preview_iso.png)
+
+![Board bottom preview](docs/preview_bottom.png)
+
+![Board bottom 3D preview](docs/preview_bottom_iso.png)
 
 ## Pictures
