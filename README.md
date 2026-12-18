@@ -1,5 +1,7 @@
 # Rollxoxo shim
 
+*2026-06-27 - 2026-06-30*
+
 Shim pcb to allow remote control of rollxio garage door via wifi or bluetooth
 
 ## IC List
